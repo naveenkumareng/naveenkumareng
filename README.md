@@ -63,7 +63,9 @@ Final-year B.Tech IT student skilled in **Java, Python, SQL and Linux**, with a 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
 </p>
 
 ---
@@ -104,6 +106,10 @@ Final-year B.Tech IT student skilled in **Java, Python, SQL and Linux**, with a 
 
 # 🧩 Projects
 
+### 📈 Investment Research Agent — *2025*
+An AI-powered autonomous investment research platform delivering real-time market intelligence, portfolio analytics, and intelligent financial insights. Built with a TypeScript frontend and a Spring Boot (Java) backend.
+🔗 [Live Demo](https://investment-research-agent-khaki.vercel.app)
+
 ### 🔐 Crypto Portfolio Tracker & Risk/Scam Analysis — *2025*
 Full-stack application for tracking cryptocurrency holdings and analyzing portfolio risk, with built-in scam-detection logic to help users make informed investment decisions.
 
@@ -118,7 +124,7 @@ Full-stack application for tracking cryptocurrency holdings and analyzing portfo
 
 # 🎯 Career Goals
 
-- 🚀 Solve ** 100+ Problems** on LeetCode
+- 🚀 Solve 150+ DSA Problems on LeetCode
 - 🤖 Build more AI-powered applications
 - 💻 Land a **Software Engineering** role
 - 🌍 Contribute to Open Source
