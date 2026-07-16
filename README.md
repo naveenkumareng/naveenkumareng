@@ -107,9 +107,6 @@ Final-year B.Tech IT student skilled in **Java, Python, SQL and Linux**, with a 
 ### 🔐 Crypto Portfolio Tracker & Risk/Scam Analysis — *2025*
 Full-stack application for tracking cryptocurrency holdings and analyzing portfolio risk, with built-in scam-detection logic to help users make informed investment decisions.
 
-### 🖼️ AI Image Detector — *2025*
-Deep learning-based system to detect AI-generated and manipulated images, with context-aware decision logic that classifies content as allowed, warned, flagged, or blocked.
-
 ---
 
 # 📜 Certifications
@@ -121,7 +118,7 @@ Deep learning-based system to detect AI-generated and manipulated images, with c
 
 # 🎯 Career Goals
 
-- 🚀 Solve **500+ DSA Problems** on LeetCode
+- 🚀 Solve ** 100+ Problems** on LeetCode
 - 🤖 Build more AI-powered applications
 - 💻 Land a **Software Engineering** role
 - 🌍 Contribute to Open Source
